@@ -1,0 +1,8 @@
+{
+  "title": "Pipeline Self Test Article",
+  "description": "This file exists to verify the publishing pipeline end to end. It should be converted, committed and archived automatically.",
+  "summary": "This file exists to verify the publishing pipeline end to end. It should be converted, committed and archived automatically.",
+  "category": "Practice",
+  "bodyHtml": "<p>This file exists to verify the publishing pipeline end to end. It should be converted, committed and archived automatically.</p>\n<h2>A section heading</h2>\n<ul>\n  <li>first bullet item</li>\n  <li>second bullet item</li>\n</ul>\n<p>Closing paragraph for the test.</p>",
+  "date": "2026-11-30"
+}
